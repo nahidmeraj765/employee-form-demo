@@ -6,13 +6,28 @@ class Home extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(
-        title: Text("Add Employee"),
-      ),
-      body: Form(child: TextFormField(
-        
-
-      ),
+      appBar: AppBar(title: Text("Add Employee")),
+      body: SingleChildScrollView(
+        padding: EdgeInsets.all(40.0),
+        child: Form(
+          child: Column(
+            children: [
+              TextFormField(decoration: InputDecoration(labelText: "Name")),
+              SizedBox(height: 20),
+              TextFormField(decoration: InputDecoration(labelText: "Age")),
+              SizedBox(height: 20),
+              TextFormField(decoration: InputDecoration(labelText: "Salary")),
+              SizedBox(height: 20),
+              ElevatedButton(
+                onPressed: () {},
+                child: Text(
+                  "Add Employee",
+                  style: TextStyle(color: Colors.deepPurple),
+                ),
+              ),
+            ],
+          ),
+        ),
       ),
     );
   }
